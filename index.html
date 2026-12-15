@@ -487,7 +487,7 @@ stage.addEventListener('pointerdown',e=>{
   let i=+g.dataset.i;const before=JSON.stringify(work);
   const it=work.items[i];
   if(!ART[it.k].flat){work.items.splice(i,1);work.items.push(it);i=work.items.length-1}
-  sel=i;drag={dx:it.x-p.x,dy:it.y-p.y,x:p.x,y:p.y,before,moved:false};pop(380);speak(ART[it.k].say);render();
+  sel=i;drag={dx:it.x-p.x,dy:it.y-p.y,x:p.x,y:p.y,before,moved:false};pop(380);render();
 });
 stage.addEventListener('pointermove',e=>{
   if(!touches.has(e.pointerId))return;
